@@ -2,11 +2,9 @@
 author: Cherry Studio
 AIGC:
   Label: "1"
-  ContentProducer: CherryStudio
-  ProduceID: 01a2d1b0-65ce-7208-984b-3d8e7c26612a
+  ContentProducer: Crove
   ReservedCode1: ""
-  ContentPropagator: CherryStudio
-  PropagateID: 01a2d1b0-65ce-7208-984b-3d8e7c26612a
+  ContentPropagator: Crove
   ReservedCode2: ""
 ---
 # DeepLX · Cloudflare Pages 部署包（带图形化配置面板）
